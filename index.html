@@ -39,6 +39,10 @@
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/112329719" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+  <style>
+    #music .release-row[hidden], #music .release-toggle[hidden] { display: none !important; }
+    #music .release-toggle { margin-top: 20px; cursor: pointer; font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; padding: 12px 20px; }
+  </style>
 </head>
 <body>
 <div class="noise"></div>
@@ -224,6 +228,7 @@
           <span>2026</span>
           <i>↗</i>
         </a>
+      <button type="button" class="release-toggle" aria-expanded="false" hidden>ВСЕ РЕЛИЗЫ ↓</button>
       </div>
 
       <div class="disco-preview-zone">
@@ -356,5 +361,23 @@
 </main>
 
 <script src="script.js"></script>
+<script>
+  (() => {
+    const list = document.querySelector('#music .release-list');
+    const toggle = list.querySelector('.release-toggle');
+    const rows = [...list.querySelectorAll('.release-row')];
+    const extra = rows.slice(6);
+    if (!extra.length) return;
+    let expanded = false;
+    function render() {
+      extra.forEach(row => { row.hidden = !expanded; });
+      toggle.setAttribute('aria-expanded', String(expanded));
+      toggle.textContent = expanded ? 'СВЕРНУТЬ ↑' : 'ВСЕ РЕЛИЗЫ ↓';
+    }
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => { expanded = !expanded; render(); });
+    render();
+  })();
+</script>
 </body>
 </html>
