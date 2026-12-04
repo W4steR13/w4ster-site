@@ -1,13 +1,13 @@
 /* ==========================================================================
-   БАЗОВЫЕ НАСТРОЙКИ И ПЕРЕМЕННЫЕ (ЭРА "ОСТАВИЛИ ДВОЕ")
+   БАЗОВЫЕ НАСТРОЙКИ И ПЕРЕМЕННЫЕ (ЭРА "КРУТИМ НА ПОВТОРЕ")
    ========================================================================== */
 :root {
   --bg: #080808;
   --fg: #dce8f5;
   --muted: #91a2ba;
   --line: #222222;
-  --pink: #b68edc; /* Лавандовый акцент «Две звезды» */
-  --acid: #9ecae8; /* Звёздно-голубой акцент «Две звезды» */
+  --pink: #ff459e; /* Неоновый розовый акцент */
+  --acid: #ffae36; /* Янтарно-оранжевый акцент */
   --accent: var(--pink);
 
   /* Единая палитра для всех страниц: фоны, текст, границы и свечения */
@@ -22,20 +22,20 @@
   --overlay-black-900: rgba(0, 0, 0, 0.9);
   --overlay-black-950: rgba(0,0,0,0.95);
   --overlay-dark-950: rgba(10, 10, 10, 0.95);
-  --overlay-lavender-120: rgba(182, 142, 220, 0.12);
-  --overlay-lavender-200: rgba(182, 142, 220, 0.2);
-  --overlay-lavender-250: rgba(182, 142, 220, 0.25);
-  --overlay-lavender-350: rgba(182, 142, 220, 0.35);
-  --overlay-lavender-400: rgba(182, 142, 220, 0.4);
-  --overlay-lavender-450: rgba(182, 142, 220, 0.45);
-  --overlay-lavender-500: rgba(182, 142, 220, 0.5);
-  --overlay-lavender-650: rgba(182, 142, 220, 0.65);
-  --overlay-lavender-80: rgba(182, 142, 220, 0.08);
+  --overlay-lavender-120: rgba(255, 69, 158, 0.12);
+  --overlay-lavender-200: rgba(255, 69, 158, 0.2);
+  --overlay-lavender-250: rgba(255, 69, 158, 0.25);
+  --overlay-lavender-350: rgba(255, 69, 158, 0.35);
+  --overlay-lavender-400: rgba(255, 69, 158, 0.4);
+  --overlay-lavender-450: rgba(255, 69, 158, 0.45);
+  --overlay-lavender-500: rgba(255, 69, 158, 0.5);
+  --overlay-lavender-650: rgba(255, 69, 158, 0.65);
+  --overlay-lavender-80: rgba(255, 69, 158, 0.08);
   --overlay-near-black-960: rgba(8, 8, 8, 0.96);
-  --overlay-sky-150: rgba(158, 202, 232, 0.15);
-  --overlay-sky-250: rgba(158, 202, 232, 0.25);
-  --overlay-sky-350: rgba(158, 202, 232, 0.35);
-  --overlay-sky-500: rgba(158, 202, 232, 0.5);
+  --overlay-sky-150: rgba(255, 174, 54, 0.15);
+  --overlay-sky-250: rgba(255, 174, 54, 0.25);
+  --overlay-sky-350: rgba(255, 174, 54, 0.35);
+  --overlay-sky-500: rgba(255, 174, 54, 0.5);
   --overlay-white-100: rgba(255, 255, 255, 0.10);
   --overlay-white-12: rgba(255, 255, 255, 0.012);
   --overlay-white-140: rgba(255, 255, 255, 0.14);
