@@ -45,7 +45,6 @@
 @keyframes winter-glow {0%,30%{opacity:.68}100%{opacity:1}}
 .winter-logo {position:relative;isolation:isolate;}
 .winter-logo .hero-logo {filter:drop-shadow(0 18px 38px #04060b) drop-shadow(0 0 15px rgba(157,205,255,.18));}
-.winter-logo:after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(246,252,255,.98) 0%,rgba(219,239,255,.8) 13%,rgba(200,225,249,.2) 28%,transparent 46%);-webkit-mask:url('/logo.png') center/100% 100% no-repeat;mask:url('/logo.png') center/100% 100% no-repeat;}
 .winter-note {display:flex;gap:12px;align-items:center;margin-top:clamp(20px,3.8vh,38px);font-size:10px;font-weight:800;letter-spacing:.18em;color:#d4e9ff;}
 .winter-note small {display:block;margin-top:6px;color:#aabed2;font-size:12px;font-weight:500;letter-spacing:.025em;}
 .winter-star {color:#ffd698;font-size:24px;text-shadow:0 0 18px #ffb44c;}
@@ -62,7 +61,6 @@
 @media(max-width:768px){.winter-garland{height:19px}.winter-note{margin-top:16px;font-size:9px;justify-content:center}.winter-note small{font-size:11px}.winter-toggle{bottom:10px;right:10px;padding:8px 10px}.winter-edition .top{padding-top:8px}}
 @media(prefers-reduced-motion:reduce){.winter-garland .bulb{animation:none}}
 </style>
-<style>.winter-logo .winter-santa-hat{position:absolute;left:40%;top:15.5%;width:15.6%;height:auto;z-index:3;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.24));}</style>
 </head>
 <body class="winter-edition">
 <div class="noise"></div>
@@ -71,7 +69,7 @@
 <button type="button" class="winter-toggle" aria-pressed="true" aria-label="Выключить снегопад"><span aria-hidden="true">✳</span> <span class="winter-toggle-text">СНЕГ: ВКЛ</span></button>
 
 <header class="top">
-  <a class="mini-logo" href="#top"><img src="/logo.png" alt="W4steR"></a>
+  <a class="mini-logo" href="#top"><img src="/test/LOGO%20NE.png" alt="W4steR"></a>
   <nav>
     <a href="#release">СВЕЖЕЕ</a>
     <a href="#music">РЕЛИЗЫ</a>
@@ -94,7 +92,7 @@
 
     <div class="hero-stage">
       <div class="hero-logo-wrap">
-        <div class="winter-logo"><img class="hero-logo" src="/logo.png" alt="W4steR"><img class="winter-santa-hat" src="data:image/webp;base64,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" alt="" aria-hidden="true" width="120" height="80"></div>
+        <div class="winter-logo"><img class="hero-logo" src="/test/LOGO%20NE.png" alt="W4steR"></div>
         <p>НЕЗАВИСИМЫЙ АРТИСТ</p>
       </div>
 
@@ -370,7 +368,7 @@
   <footer class="site-footer">
     <div class="footer-left">
       <a href="#top" class="footer-logo">
-        <img src="/logo.png" alt="W4steR">
+        <img src="/test/LOGO%20NE.png" alt="W4steR">
       </a>
       <span class="footer-copy">© 2026 W4STER MUSIC. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>
     </div>
