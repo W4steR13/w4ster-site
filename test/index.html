@@ -3,56 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>W4steR — музыка без рамок</title>
+  <title>W4steR — Winter Edition 2026</title>
   
   <!-- SEO Мета-теги -->
-  <meta name="description" content="Официальный сайт независимого артиста W4steR. Новый сингл «Не знаю, как это работает», релизы, дискография и стриминговые платформы.">
-  <meta name="keywords" content="W4steR, W4steR Music, Не знаю как это работает, Оставили двое, Скажи ей, Карточный домик, независимый артист, музыка без рамок, дискография">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Официальный сайт независимого артиста W4steR. Новый сингл «Крутим на повторе», релизы, дискография и стриминговые платформы.">
+  <meta name="keywords" content="W4steR, W4steR Music, Крутим на повторе, Не знаю как это работает, Оставили двое, Скажи ей, Карточный домик, независимый артист, музыка без рамок, дискография">
+  <meta name="robots" content="noindex, nofollow">
 
   <!-- Open Graph / Превью для Telegram, VK и соцсетей -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://w4ster.ru/">
+  <meta property="og:url" content="https://w4ster.ru/test/">
   <meta property="og:title" content="W4steR — музыка без рамок">
-  <meta property="og:description" content="Официальный ресурс независимого артиста W4steR. Новый релиз «Не знаю, как это работает», полная дискография и ссылки.">
-  <meta property="og:image" content="ne_znayu_kak_eto_rabotaet.png">
+  <meta property="og:description" content="Официальный ресурс независимого артиста W4steR. Новый релиз «Крутим на повторе», полная дискография и ссылки.">
+  <meta property="og:image" content="https://w4ster.ru/krutim_na_povtore.png">
 
   <!-- Фавиконка -->
-  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="icon" href="/favicon.png" type="image/png">
 
   <!-- Шрифты и стили -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-      (function(m,e,t,r,i,k,a){
-          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-          m[i].l=1*new Date();
-          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112329719', 'ym');
-
-      ym(112329719, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/112329719" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-<link rel="stylesheet" href="zlyuka-web.css">
+  
+  <style>
+    #music .release-list > .release-row:nth-of-type(n+7) { display: none !important; }
+  </style>
+<style>
+/* Winter preview: all changes confined to /test/index.html. */
+.winter-edition { --bg:#080b13; --line:#253044; --surface-footer:#070a11; }
+.winter-edition .hero { background:radial-gradient(ellipse at 18% 39%,rgba(83,119,180,.20),transparent 46%),radial-gradient(ellipse at 88% 18%,rgba(50,72,129,.19),transparent 48%),linear-gradient(155deg,#080b12 0%,#101827 62%,#080b13 100%); }
+.winter-edition .hero:after { content:"";position:absolute;inset:auto 0 0;height:22%;pointer-events:none;background:linear-gradient(transparent,rgba(117,169,220,.065)); }
+.winter-edition .bt1,.winter-edition .bt2 {-webkit-text-stroke-color:rgba(193,222,255,.19);color:rgba(205,230,255,.018);}
+.winter-edition .top .edition {color:#b4c0d0;}
+.winter-edition .top .edition b {color:#d8ecff;}
+.winter-edition .top {padding-top:12px;}
+.winter-garland {position:absolute;top:0;left:0;width:100%;height:28px;z-index:25;pointer-events:none;overflow:hidden;}
+.winter-garland svg {width:100%;height:100%;display:block;overflow:visible;}
+.winter-garland .bulb {animation:winter-glow 4.8s ease-in-out infinite alternate;}
+@keyframes winter-glow {0%,30%{opacity:.68}100%{opacity:1}}
+.winter-logo {position:relative;isolation:isolate;}
+.winter-logo .hero-logo {filter:drop-shadow(0 18px 38px #04060b) drop-shadow(0 0 15px rgba(157,205,255,.18));}
+.winter-logo:after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(246,252,255,.98) 0%,rgba(219,239,255,.8) 13%,rgba(200,225,249,.2) 28%,transparent 46%);-webkit-mask:url('/logo.png') center/100% 100% no-repeat;mask:url('/logo.png') center/100% 100% no-repeat;}
+.winter-note {display:flex;gap:12px;align-items:center;margin-top:clamp(20px,3.8vh,38px);font-size:10px;font-weight:800;letter-spacing:.18em;color:#d4e9ff;}
+.winter-note small {display:block;margin-top:6px;color:#aabed2;font-size:12px;font-weight:500;letter-spacing:.025em;}
+.winter-star {color:#ffd698;font-size:24px;text-shadow:0 0 18px #ffb44c;}
+.winter-edition .feature,.winter-edition .discography,.winter-edition .manifesto,.winter-edition .links {background-image:linear-gradient(155deg,rgba(81,121,174,.055),transparent 55%);}
+.winter-farewell {padding:clamp(36px,7vw,100px) 7.5vw;background:radial-gradient(ellipse at 80% 100%,#1b2b44 0%,transparent 65%),#0a101b;border-top:1px solid #26354c;position:relative;overflow:hidden;}
+.winter-farewell>span {font:700 11px 'Space Mono',monospace;letter-spacing:.16em;color:#aabed2;}
+.winter-farewell strong {display:block;font:700 clamp(38px,6vw,88px)/1.07 'Oswald',sans-serif;letter-spacing:-.02em;color:#e8f3ff;margin:20px 0;}
+.winter-farewell strong span {color:var(--pink);}
+.winter-farewell p {color:#aabed2;margin:0;}
+#winter-snow {position:fixed;inset:0;width:100%;height:100%;z-index:19;pointer-events:none;}
+.winter-toggle {position:fixed;bottom:16px;right:16px;z-index:101;display:flex;align-items:center;gap:8px;padding:10px 13px;background:rgba(9,15,25,.92);color:#e0edfb;border:1px solid #465770;font:700 10px 'Space Mono',monospace;letter-spacing:.06em;cursor:pointer;}
+.winter-toggle:hover,.winter-toggle:focus-visible {border-color:#d6eaff;outline-offset:3px;}
+.winter-toggle span:first-child {font-size:15px;color:#d4ebff;}
+@media(max-width:768px){.winter-garland{height:19px}.winter-note{margin-top:16px;font-size:9px;justify-content:center}.winter-note small{font-size:11px}.winter-toggle{bottom:10px;right:10px;padding:8px 10px}.winter-edition .top{padding-top:8px}}
+@media(prefers-reduced-motion:reduce){.winter-garland .bulb{animation:none}}
+</style>
 </head>
-<body>
+<body class="winter-edition">
 <div class="noise"></div>
+<canvas id="winter-snow" aria-hidden="true"></canvas>
+<div class="winter-garland" aria-hidden="true"></div>
+<button type="button" class="winter-toggle" aria-pressed="true" aria-label="Выключить снегопад"><span aria-hidden="true">✳</span> <span class="winter-toggle-text">СНЕГ: ВКЛ</span></button>
 
 <header class="top">
-  <a class="mini-logo" href="#top"><img src="logo.png" alt="W4steR"></a>
+  <a class="mini-logo" href="#top"><img src="/logo.png" alt="W4steR"></a>
   <nav>
     <a href="#release">СВЕЖЕЕ</a>
     <a href="#music">РЕЛИЗЫ</a>
     <a href="#about">ОБО МНЕ</a>
     <a href="#links">ССЫЛКИ</a>
   </nav>
-  <span class="edition">W4STER MUSIC / 2026</span>
+  <span class="edition">W4STER MUSIC / <b>WINTER 2026</b></span>
 </header>
 
 <main id="top">
@@ -68,7 +93,7 @@
 
     <div class="hero-stage">
       <div class="hero-logo-wrap">
-        <img class="hero-logo" src="logo.png" alt="W4steR">
+        <div class="winter-logo"><img class="hero-logo" src="/logo.png" alt="W4steR"></div>
         <p>НЕЗАВИСИМЫЙ АРТИСТ</p>
       </div>
 
@@ -79,12 +104,13 @@
           <span class="outline">ДРУГОЙ ЗВУК.</span>
         </h1>
         <p>Разные жанры, разные состояния. Один проект.</p>
+        <div class="winter-note"><span class="winter-star" aria-hidden="true">✦</span><span>ЗИМА 2026 / 27<small>С наступающим Новым годом!</small></span></div>
       </div>
     </div>
 
     <a class="release-strip" href="#release">
       <span class="strip-tag"><i></i> СВЕЖИЙ РЕЛИЗ</span>
-      <strong>НЕ ЗНАЮ, КАК ЭТО РАБОТАЕТ</strong>
+      <strong>КРУТИМ НА ПОВТОРЕ</strong>
       <span class="go">СЛУШАТЬ ↓</span>
     </a>
   </section>
@@ -96,7 +122,7 @@
     
     <div class="feature-stage">
       <div class="cover-wrap">
-        <img class="cover" src="ne_znayu_kak_eto_rabotaet.png" alt="Обложка Не знаю, как это работает">
+        <img class="cover" src="/krutim_na_povtore.png" alt="Обложка Крутим на повторе">
         <span class="corner c1"></span>
         <span class="corner c2"></span>
       </div>
@@ -104,11 +130,11 @@
       <div class="feature-copy">
         <span class="eyebrow">СИНГЛ · 2026</span>
         <h2 class="release-heading">
-          <span class="h-line-white">НЕ ЗНАЮ,</span>
-          <span class="h-line-pink">КАК ЭТО РАБОТАЕТ</span>
+          <span class="h-line-white">КРУТИМ</span>
+          <span class="h-line-pink">НА ПОВТОРЕ</span>
         </h2>
-        <p class="desc">Я не знаю, как это работает. Но продолжаю двигаться вперёд.</p>
-        <a class="listen" href="https://band.link/BGAWd" target="_blank" rel="noopener">
+        <p class="desc">«Крутим на повторе» — новый сингл W4steR.</p>
+        <a class="listen" href="https://band.link/tbpYq" target="_blank" rel="noopener">
           <span>СЛУШАТЬ НА ПЛОЩАДКАХ</span> <b>↗</b>
         </a>
       </div>
@@ -116,71 +142,6 @@
 
     <div class="feature-sidebar-right">
       <span>OUT NOW</span> // 2026 AUDIO STREAMING
-    </div>
-  </section>
-
-  <!-- Секретный тизер следующего релиза. Не переносить в main до согласования. -->
-  <section class="next-chapter" id="next-chapter" aria-labelledby="next-chapter-title">
-    <div class="next-chapter-photo" aria-hidden="true"></div>
-    <div class="next-chapter-dim" aria-hidden="true"></div>
-    <div class="next-chapter-content">
-      <span class="next-chapter-kicker"><svg class="nc-lock-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg> W4STER MUSIC / LOCKED</span>
-      <h2 id="next-chapter-title">СКОРО</h2>
-      <p class="next-chapter-subtitle">До открытия осталось</p>
-      <div class="next-chapter-timer" id="nextChapterTimer" role="timer" aria-label="Обратный отсчёт до 30 октября 2026 года">
-        <div class="next-chapter-unit"><strong id="ncDays">--</strong><span>ДНЕЙ</span></div>
-        <div class="next-chapter-unit"><strong id="ncHours">--</strong><span>ЧАСОВ</span></div>
-        <div class="next-chapter-unit"><strong id="ncMinutes">--</strong><span>МИНУТ</span></div>
-        <div class="next-chapter-unit"><strong id="ncSeconds">--</strong><span>СЕКУНД</span></div>
-      </div>
-      <div class="next-chapter-date"><svg class="nc-lock-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg><span>30 / 10 / 2026</span></div>
-      <div class="next-chapter-reveal">
-        <h3>ЭТАПЫ РАСКРЫТИЯ</h3>
-        <div class="next-chapter-stages" aria-label="Этапы раскрытия анонса">
-          <button type="button" class="next-chapter-stage is-revealed nc-reveal-trigger" aria-haspopup="dialog" aria-controls="ncHintDialog">
-            <span class="next-chapter-stage-number">01</span>
-            <span class="next-chapter-stage-icon" aria-hidden="true">✦</span>
-            <span class="next-chapter-stage-label">ПОСЛАНИЕ</span>
-            <span class="next-chapter-stage-state">НАЖМИ, ЧТОБЫ ОТКРЫТЬ</span>
-          </button>
-          <div class="next-chapter-stage is-locked">
-            <span class="next-chapter-stage-number">02</span>
-            <span class="next-chapter-stage-icon" aria-hidden="true"><svg class="nc-lock-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg></span>
-            <span class="next-chapter-stage-label">СКРЫТО</span>
-            <span class="next-chapter-stage-state">ОЖИДАНИЕ</span>
-          </div>
-          <div class="next-chapter-stage is-locked">
-            <span class="next-chapter-stage-number">03</span>
-            <span class="next-chapter-stage-icon" aria-hidden="true"><svg class="nc-lock-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg></span>
-            <span class="next-chapter-stage-label">СКРЫТО</span>
-            <span class="next-chapter-stage-state">ОЖИДАНИЕ</span>
-          </div>
-          <div class="next-chapter-stage is-locked">
-            <span class="next-chapter-stage-number">04</span>
-            <span class="next-chapter-stage-icon" aria-hidden="true"><svg class="nc-lock-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg></span>
-            <span class="next-chapter-stage-label">ФИНАЛ</span>
-            <span class="next-chapter-stage-state">30.10</span>
-          </div>
-        </div>
-        <p class="next-chapter-reveal-note">До релиза будут открываться новые детали</p>
-        <div class="nc-pet" id="ncPet" aria-label="Загадочный пушистый хранитель секретов">
-          <div class="nc-pet-bubble" id="ncPetBubble" role="status" aria-live="polite" hidden></div>
-          <button class="nc-pet-button" id="ncPetButton" type="button" aria-label="Поговорить с пушистым хранителем">
-            <span class="nc-pet-sprite" id="ncPetSprite" aria-hidden="true"></span>
-          </button>
-          <button class="nc-pet-dismiss" id="ncPetDismiss" type="button" aria-label="Скрыть питомца">×</button>
-        </div>
-
-        <div class="nc-hint-dialog" id="ncHintDialog" role="dialog" aria-modal="true" aria-labelledby="ncHintText" hidden>
-          <div class="nc-hint-backdrop" data-close-hint></div>
-          <div class="nc-hint-panel">
-            <button class="nc-hint-close" type="button" aria-label="Закрыть подсказку" data-close-hint>×</button>
-            <span class="nc-hint-eyebrow">01 / ПОСЛАНИЕ</span>
-            <p id="ncHintText">«Злюка ты.»</p>
-            <span class="nc-hint-bottom">ПРОДОЛЖЕНИЕ СЛЕДУЕТ…</span>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -195,7 +156,7 @@
       </div>
       <div class="section-head-side">
         <p>РАЗНЫЕ ИСТОРИИ.<br>ОДИН ПРОЕКТ.</p>
-        <a class="disco-all-btn" href="discography.html">
+        <a class="disco-all-btn" href="/discography.html">
           <span>ВСЯ ДИСКОГРАФИЯ</span> <b>→</b>
         </a>
       </div>
@@ -203,11 +164,33 @@
 
     <div class="disco-layout">
       <div class="release-list">
-        <!-- 01. Не знаю, как это работает -->
-        <a class="release-row" href="https://band.link/BGAWd" target="_blank" rel="noopener"
-           data-cover="ne_znayu_kak_eto_rabotaet.png" data-title="НЕ ЗНАЮ, КАК ЭТО РАБОТАЕТ">
+        <!-- Крутим на повторе -->
+        <a class="release-row" href="https://band.link/tbpYq" target="_blank" rel="noopener"
+           data-cover="/krutim_na_povtore.png" data-title="КРУТИМ НА ПОВТОРЕ">
           <span class="num">01</span>
-          <span class="mobile-cover"><img src="ne_znayu_kak_eto_rabotaet.png" alt="Не знаю, как это работает"></span>
+          <span class="mobile-cover"><img src="/krutim_na_povtore.png" alt="Крутим на повторе"></span>
+          <strong>КРУТИМ НА ПОВТОРЕ</strong>
+          <span>СИНГЛ</span>
+          <span>2026</span>
+          <i>↗</i>
+        </a>
+
+        <!-- Две звезды -->
+        <a class="release-row" href="https://band.link/LwEjk" target="_blank" rel="noopener"
+           data-cover="/dve_zvezdy.png" data-title="ДВЕ ЗВЕЗДЫ">
+          <span class="num">02</span>
+          <span class="mobile-cover"><img src="/dve_zvezdy.png" alt="Две звезды" onerror="this.onerror=null;this.src='/ne_znayu_kak_eto_rabotaet.png'"></span>
+          <strong>ДВЕ ЗВЕЗДЫ</strong>
+          <span>СИНГЛ</span>
+          <span>2026</span>
+          <i>↗</i>
+        </a>
+
+        <!-- 02. Не знаю, как это работает -->
+        <a class="release-row" href="https://band.link/BGAWd" target="_blank" rel="noopener"
+           data-cover="/ne_znayu_kak_eto_rabotaet.png" data-title="НЕ ЗНАЮ, КАК ЭТО РАБОТАЕТ">
+          <span class="num">03</span>
+          <span class="mobile-cover"><img src="/ne_znayu_kak_eto_rabotaet.png" alt="Не знаю, как это работает"></span>
           <strong>НЕ ЗНАЮ, КАК ЭТО РАБОТАЕТ</strong>
           <span>СИНГЛ</span>
           <span>2026</span>
@@ -216,9 +199,9 @@
 
         <!-- 02. Оставили двое -->
         <a class="release-row" href="https://band.link/ndnD7" target="_blank" rel="noopener" 
-           data-cover="ostavili_dvoe.png" data-title="ОСТАВИЛИ ДВОЕ">
-          <span class="num">02</span>
-          <span class="mobile-cover"><img src="ostavili_dvoe.png" alt="Оставили двое"></span>
+           data-cover="/ostavili_dvoe.png" data-title="ОСТАВИЛИ ДВОЕ">
+          <span class="num">04</span>
+          <span class="mobile-cover"><img src="/ostavili_dvoe.png" alt="Оставили двое"></span>
           <strong>ОСТАВИЛИ ДВОЕ</strong>
           <span>СИНГЛ</span>
           <span>2026</span>
@@ -227,9 +210,9 @@
 
         <!-- 03. Скажи ей! -->
         <a class="release-row" href="https://band.link/Q2gHJ" target="_blank" rel="noopener" 
-           data-cover="skazhi_ey.png" data-title="СКАЖИ ЕЙ!">
-          <span class="num">03</span>
-          <span class="mobile-cover"><img src="skazhi_ey.png" alt="Скажи ей!"></span>
+           data-cover="/skazhi_ey.png" data-title="СКАЖИ ЕЙ!">
+          <span class="num">05</span>
+          <span class="mobile-cover"><img src="/skazhi_ey.png" alt="Скажи ей!"></span>
           <strong>СКАЖИ ЕЙ!</strong>
           <span>СИНГЛ</span>
           <span>2026</span>
@@ -238,9 +221,9 @@
 
         <!-- 04. Карточный домик -->
         <a class="release-row" href="https://band.link/RoUGm" target="_blank" rel="noopener" 
-           data-cover="Card_House.png" data-title="КАРТОЧНЫЙ ДОМИК">
-          <span class="num">04</span>
-          <span class="mobile-cover"><img src="Card_House.png" alt="Карточный домик"></span>
+           data-cover="/Card_House.png" data-title="КАРТОЧНЫЙ ДОМИК">
+          <span class="num">06</span>
+          <span class="mobile-cover"><img src="/Card_House.png" alt="Карточный домик"></span>
           <strong>КАРТОЧНЫЙ ДОМИК</strong>
           <span>СИНГЛ</span>
           <span>2026</span>
@@ -249,9 +232,9 @@
 
         <!-- 05. Когда все дома -->
         <a class="release-row" href="https://band.link/Wa5aT" target="_blank" rel="noopener" 
-           data-cover="When_Everyone_Is_Home.png" data-title="КОГДА ВСЕ ДОМА">
-          <span class="num">05</span>
-          <span class="mobile-cover"><img src="When_Everyone_Is_Home.png" alt="Когда все дома"></span>
+           data-cover="/When_Everyone_Is_Home.png" data-title="КОГДА ВСЕ ДОМА">
+          <span class="num">07</span>
+          <span class="mobile-cover"><img src="/When_Everyone_Is_Home.png" alt="Когда все дома"></span>
           <strong>КОГДА ВСЕ ДОМА</strong>
           <span>EP</span>
           <span>2026</span>
@@ -260,9 +243,9 @@
 
         <!-- 06. Бессмертны -->
         <a class="release-row" href="https://band.link/FKiAl" target="_blank" rel="noopener" 
-           data-cover="Immortals.png" data-title="БЕССМЕРТНЫ (FEAT. SHU.NT)">
-          <span class="num">06</span>
-          <span class="mobile-cover"><img src="Immortals.png" alt="Бессмертны"></span>
+           data-cover="/Immortals.png" data-title="БЕССМЕРТНЫ (FEAT. SHU.NT)">
+          <span class="num">08</span>
+          <span class="mobile-cover"><img src="/Immortals.png" alt="Бессмертны"></span>
           <strong>БЕССМЕРТНЫ (FEAT. SHU.NT)</strong>
           <span>СИНГЛ</span>
           <span>2026</span>
@@ -306,7 +289,7 @@
 
       <div class="manifesto-visual">
         <div class="artist-polaroid">
-          <img src="hero.jpg" alt="W4steR">
+          <img src="/hero.jpg" alt="W4steR">
           <div class="tape-corner"></div>
         </div>
         <div class="scribble-badge">
@@ -368,7 +351,7 @@
           <strong>VK СООБЩЕСТВО</strong>
         </a>
 
-        <a href="https://band.link/BGAWd" target="_blank" rel="noopener" class="link-card pink-hover">
+        <a href="https://band.link/tbpYq" target="_blank" rel="noopener" class="link-card pink-hover">
           <div class="card-head"><span>09 / SMART LINK</span><i>↗</i></div>
           <strong>BANDLINK</strong>
         </a>
@@ -382,10 +365,11 @@
   </section>
 
   <!-- 6. Футер -->
+  <div class="winter-farewell"><span>W4STER MUSIC / 2026 → 2027</span><strong>ПУСТЬ НОВЫЙ ГОД<br>ЗВУЧИТ ПО-ТВОЕМУ<span>.</span></strong><p>Спасибо, что слушаете. С наступающим!</p></div>
   <footer class="site-footer">
     <div class="footer-left">
       <a href="#top" class="footer-logo">
-        <img src="logo.png" alt="W4steR">
+        <img src="/logo.png" alt="W4steR">
       </a>
       <span class="footer-copy">© 2026 W4STER MUSIC. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>
     </div>
@@ -399,7 +383,53 @@
   </footer>
 </main>
 
-<script src="script.js"></script>
-<script defer src="zlyuka-web.js"></script>
+<script src="/script.js"></script>
+
+<script>
+(() => {
+  const garland=document.querySelector('.winter-garland');
+  const colors=['#ffc16d','#ff648e','#a6dcff','#82e1c4','#d4b8ff'];
+  let wire='<path d="M0 1 Q50 21 100 1 T200 1 T300 1 T400 1 T500 1 T600 1 T700 1 T800 1 T900 1 T1000 1 T1100 1 T1200 1" stroke="#53645f" stroke-width="1.3" fill="none"/>';
+  // Use matching individual arches, so every light hangs from its wire.
+  wire='<path d="M0 1 '+Array.from({length:12},(_,i)=>'Q'+(i*100+50)+' 21 '+(i*100+100)+' 1').join(' ')+'" stroke="#53645f" stroke-width="1.2" fill="none"/>';
+  let bulbs='';
+  for(let i=0;i<36;i++){
+    const x=(i+.5)*1200/36,t=(x%100)/100,y=1+40*t*(1-t),c=colors[i%colors.length];
+    bulbs+='<g class="bulb" style="animation-delay:-'+(i%7)*.61+'s"><path d="M'+x+' '+y+'v3" stroke="#82918b" stroke-width="1.1"/><circle cx="'+x+'" cy="'+(y+6)+'" r="8" fill="'+c+'" opacity=".10"/><ellipse cx="'+x+'" cy="'+(y+6)+'" rx="2.6" ry="3.7" fill="'+c+'"/><ellipse cx="'+(x-.65)+'" cy="'+(y+5)+'" rx=".7" ry="1.1" fill="#fff" opacity=".8"/></g>';
+  }
+  garland.innerHTML='<svg viewBox="0 0 1200 25" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">'+wire+bulbs+'</svg>';
+  const canvas=document.getElementById('winter-snow'),ctx=canvas.getContext('2d'),toggle=document.querySelector('.winter-toggle'),label=toggle.querySelector('.winter-toggle-text');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let enabled=!reduced.matches,frame=0,last=0,w=0,h=0,flakes=[];
+  try{const saved=sessionStorage.getItem('w4ster-winter-snow');if(saved!==null&&!reduced.matches)enabled=saved==='on';}catch(e){}
+  function resize(){
+    w=innerWidth;h=innerHeight;const d=Math.min(devicePixelRatio||1,2);
+    canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);
+    const count=Math.min(105,Math.max(32,Math.round(w*h/16000)));
+    flakes=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,r:.7+Math.random()*2,vy:16+Math.random()*37,vx:-7+Math.random()*14,phase:Math.random()*Math.PI*2,a:.18+Math.random()*.55}));
+  }
+  function draw(now){
+    const dt=last?Math.min((now-last)/1000,.05):0;last=now;
+    ctx.clearRect(0,0,w,h);
+    for(const f of flakes){
+      f.x+=(f.vx+Math.sin(now*.0008+f.phase)*8)*dt;f.y+=f.vy*dt;
+      if(f.y>h+5){f.y=-5;f.x=Math.random()*w;}if(f.x>w+5)f.x=-5;if(f.x< -5)f.x=w+5;
+      ctx.beginPath();ctx.fillStyle='rgba(230,243,255,'+f.a+')';ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();
+    }
+    frame=requestAnimationFrame(draw);
+  }
+  function sync(){
+    cancelAnimationFrame(frame);frame=0;last=0;
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.setAttribute('aria-label',enabled?'Выключить снегопад':'Включить снегопад');
+    label.textContent=enabled?'СНЕГ: ВКЛ':'СНЕГ: ВЫКЛ';
+    if(enabled&&!document.hidden)frame=requestAnimationFrame(draw);else ctx.clearRect(0,0,w,h);
+  }
+  if(!ctx){toggle.hidden=true;return;}
+  resize();sync();window.addEventListener('resize',resize,{passive:true});
+  document.addEventListener('visibilitychange',sync);
+  toggle.addEventListener('click',()=>{enabled=!enabled;try{sessionStorage.setItem('w4ster-winter-snow',enabled?'on':'off');}catch(e){}sync();});
+  reduced.addEventListener('change',e=>{if(e.matches){enabled=false;sync();}});
+})();
+</script>
 </body>
 </html>
