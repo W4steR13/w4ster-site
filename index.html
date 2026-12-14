@@ -42,19 +42,22 @@
   <style>
     #music .release-list > .release-row:nth-of-type(n+7) { display: none !important; }
   </style>
+<link rel="stylesheet" href="/winter-2026.css">
 </head>
-<body>
+<body class="winter-edition">
 <div class="noise"></div>
+<canvas id="winter-snow" aria-hidden="true"></canvas>
+<div class="winter-garland" aria-hidden="true"></div>
 
 <header class="top">
-  <a class="mini-logo" href="#top"><img src="logo.png" alt="W4steR"></a>
+  <a class="mini-logo" href="#top"><img src="/logo-winter.png" alt="W4steR"></a>
   <nav>
     <a href="#release">СВЕЖЕЕ</a>
     <a href="#music">РЕЛИЗЫ</a>
     <a href="#about">ОБО МНЕ</a>
     <a href="#links">ССЫЛКИ</a>
   </nav>
-  <span class="edition">W4STER MUSIC / 2026</span>
+  <div class="winter-header-tools"><span class="edition">W4STER MUSIC / <b>WINTER 2026</b></span><button type="button" class="winter-toggle" aria-pressed="true" aria-label="Выключить снегопад"><span aria-hidden="true">✳</span> <span class="winter-toggle-text">СНЕГ: ВКЛ</span></button></div>
 </header>
 
 <main id="top">
@@ -70,7 +73,7 @@
 
     <div class="hero-stage">
       <div class="hero-logo-wrap">
-        <img class="hero-logo" src="logo.png" alt="W4steR">
+        <div class="winter-logo"><img class="hero-logo" src="/logo-winter.png" alt="W4steR"></div>
         <p>НЕЗАВИСИМЫЙ АРТИСТ</p>
       </div>
 
@@ -81,6 +84,7 @@
           <span class="outline">ДРУГОЙ ЗВУК.</span>
         </h1>
         <p>Разные жанры, разные состояния. Один проект.</p>
+        <div class="winter-note"><span class="winter-star" aria-hidden="true">✦</span><span>НОВЫЙ ГОД. НОВЫЙ ЗВУК.<small>Всё самое интересное ещё впереди.</small></span></div>
       </div>
     </div>
 
@@ -341,10 +345,11 @@
   </section>
 
   <!-- 6. Футер -->
+  <div class="winter-farewell"><span>W4STER MUSIC / 2026 → 2027</span><strong>ПУСТЬ НОВЫЙ ГОД<br>ЗВУЧИТ ПО-ТВОЕМУ<span>.</span></strong><p>Спасибо, что слушаете. С наступающим!</p></div>
   <footer class="site-footer">
     <div class="footer-left">
       <a href="#top" class="footer-logo">
-        <img src="logo.png" alt="W4steR">
+        <img src="/logo-winter.png" alt="W4steR">
       </a>
       <span class="footer-copy">© 2026 W4STER MUSIC. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span>
     </div>
@@ -360,5 +365,6 @@
 
 <script src="script.js"></script>
 
+<script defer src="/winter-2026.js"></script>
 </body>
 </html>
