@@ -179,13 +179,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .shot:hover img{transform:scale(1.04)}
 .shot figcaption,.shot .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 16px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;background:linear-gradient(0deg,rgba(var(--bg-rgb),.92),transparent);font-weight:600;font-size:.95rem}
 .cap span{font:400 .72rem/1.3 var(--f-mono);color:var(--mint);letter-spacing:.06em;white-space:nowrap}
-.s1{grid-column:span 4;aspect-ratio:auto;min-height:340px}
-.s2{grid-column:span 2;aspect-ratio:auto;min-height:340px}
-.s3{grid-column:span 3}
-.s4{grid-column:span 3}
-.s2 img{object-position:50% 40%}
-.s4 img{object-position:50% 50%}
-.gal-note{font:400 .78rem/1.5 var(--f-mono);color:var(--mute);margin-top:20px}
+.bento .shot{grid-column:span 3;aspect-ratio:16/9}
 
 /* roadmap */
 .road{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
@@ -257,7 +251,7 @@ footer{border-top:1px solid var(--line);padding-block:48px 56px}
   .header .wrap{gap:12px}
   .nav a.cta{padding:9px 14px;font-size:.9rem;margin-left:0}
   .feat,.strat{grid-column:span 12;grid-template-columns:minmax(0,1fr)}
-  .s1,.s2,.s3,.s4{grid-column:span 6;min-height:0;aspect-ratio:16/10}
+  .bento .shot{grid-column:span 6}
   .foot{grid-template-columns:minmax(0,1fr)}
   .hud-cell{padding:14px 16px}
   .btn{padding:16px 22px}
@@ -325,17 +319,15 @@ window.NODEWORK_SITE = { version: '0.18.0 Alpha', downloadUrl: 'https://drive.go
 
   <section id="teaser" aria-labelledby="teaser-t">
     <div class="wrap">
-      <div class="gal-head">
-        <div class="kicker">Alpha 0.18.0</div>
-        <h2 id="teaser-t">Сезоны <em>и погода</em></h2>
-        <p>Исследуй долину, строй производство и планируй работу на три дня вперёд. Осадки меняют влажность почвы, а снег замедляет поставки.</p>
+      <div class="gal-head"><h2 id="gal-t">Скриншоты <em>Alpha 0.18.0</em></h2><p>От первых построек и экспедиций до производственных цепочек, торговли и зимних поставок.</p></div>
+      <div class="bento">
+        <button class="shot" type="button" aria-label="Открыть крупнее: Первые постройки"><img src="assets/nodework-018-start.jpg" width="1600" height="900" loading="lazy" alt="Стартовый участок и открытый каталог строительства"><span class="cap">Первые постройки <span>открыть</span></span></button>
+        <button class="shot" type="button" aria-label="Открыть крупнее: Экспедиции"><img src="assets/nodework-018-exploration.jpg" width="1600" height="900" loading="lazy" alt="Панель исследования и граница тумана"><span class="cap">Экспедиции <span>открыть</span></span></button>
+        <button class="shot" type="button" aria-label="Открыть крупнее: Производственный район"><img src="assets/nodework-018-industry.jpg" width="1600" height="900" loading="lazy" alt="Мастерские, склады и огороды в развитой долине"><span class="cap">Производственный район <span>открыть</span></span></button>
+        <button class="shot" type="button" aria-label="Открыть крупнее: Ноды и связи"><img src="assets/nodework-018-network.jpg" width="1600" height="900" loading="lazy" alt="Редактор производственных цепочек с подключёнными зданиями"><span class="cap">Ноды и связи <span>открыть</span></span></button>
+        <button class="shot" type="button" aria-label="Открыть крупнее: Рынок и спрос"><img src="assets/nodework-018-market.jpg" width="1600" height="900" loading="lazy" alt="Торговое окно со спросом и ценами по товарам"><span class="cap">Рынок и спрос <span>открыть</span></span></button>
+        <button class="shot" type="button" aria-label="Открыть крупнее: Зима и прогноз"><img src="assets/nodework-018-winter.jpg" width="1600" height="900" loading="lazy" alt="Зимняя долина с прогнозом погоды и условиями доставки"><span class="cap">Зима и прогноз <span>открыть</span></span></button>
       </div>
-      <video controls playsinline preload="none" width="1280" height="720"
-        poster="assets/nodework-018-poster.jpg" aria-label="Геймплейный тизер NODEWORK Alpha 0.18.0"
-        style="display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#132821">
-        <source src="assets/nodework-018-teaser.mp4" type="video/mp4">
-        <a href="assets/nodework-018-teaser.mp4">Открыть тизер MP4</a>
-      </video>
     </div>
   </section>
 
@@ -350,8 +342,8 @@ window.NODEWORK_SITE = { version: '0.18.0 Alpha', downloadUrl: 'https://drive.go
         <blockquote>Важно не сколько построено, а как всё работает вместе.<cite>из записок разработчика</cite></blockquote>
       </div>
       <figure class="window" style="margin:0">
-        <div class="window-bar"><i></i><i></i><i></i><span>NODEWORK 0.14.0 · скриншот из игры</span></div>
-        <img src="assets/gameplay-industry.webp" width="1166" height="756" loading="lazy" alt="Скриншот игры: застроенная долина с мастерскими, складами и цепочками зданий, сверху панель ресурсов и цель «Проект Горизонт»">
+        <div class="window-bar"><i></i><i></i><i></i><span>NODEWORK 0.18.0 · производственный район</span></div>
+        <img src="assets/nodework-018-industry.jpg" width="1600" height="900" loading="lazy" alt="Производственный район с мастерскими, складами и огородами">
       </figure>
     </div>
   </section>
@@ -398,7 +390,7 @@ window.NODEWORK_SITE = { version: '0.18.0 Alpha', downloadUrl: 'https://drive.go
             <h3>Соединяй цепочки</h3>
             <p>Связывай здания в производственную сеть, управляй потоками и ищи узкие места. Окно сетей показывает все связи сразу: сколько работает, сколько простаивает, сколько приносит.</p>
           </div>
-          <figure class="window" style="margin:0"><div class="window-bar"><i></i><i></i><i></i><span>Сети производства · 49 связей</span></div><img src="assets/gameplay-network.webp" width="1600" height="832" loading="lazy" alt="Скриншот игры: экран сетей производства, десятки зданий связаны разноцветными линиями"></figure>
+          <figure class="window" style="margin:0"><div class="window-bar"><i></i><i></i><i></i><span>Сети производства · Alpha 0.18.0</span></div><img src="assets/nodework-018-network.jpg" width="1600" height="900" loading="lazy" alt="Экран сетей производства с подключёнными складами и мастерскими"></figure>
         </article>
         <article class="feat"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14 16 5l12 9"/><path d="M7 13v13h18V13"/><path d="M13 26v-8h6v8"/></svg></div><h3>Строй и развивай</h3><p>Покупай землю, возводи мастерские, добывай ресурсы и открывай новые производства. Участки растут вместе с твоими планами.</p></article>
         <article class="feat"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26V6M4 26h24"/><path d="m8 20 6-6 4 4 8-9"/><path d="M21 9h5v5"/></svg></div><h3>Чувствуй рынок</h3><p>Следи за спросом и расходами. Перепроизводство способно превратить прибыль в убытки, а события вроде «Конкурент сбивает цены» держат в тонусе.</p></article>
