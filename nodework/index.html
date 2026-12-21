@@ -271,7 +271,7 @@ footer{border-top:1px solid var(--line);padding-block:48px 56px}
 
 <script>/*CONFIG*/
 /* Укажи прямой HTTPS-адрес сборки, когда она будет проверена. Пока адрес пуст, сайт честно пишет «Сборка готовится». */
-window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.google.com/file/d/1oQOzQ9hlFri5xpSJgGjYzDDgO-FwLlBl/view?usp=sharing', repositoryUrl: '' };
+window.NODEWORK_SITE = { version: '0.18.0 Alpha', downloadUrl: 'https://drive.google.com/file/d/1RMadd6te8qVyIAEU9q8uXp32BBoJI_-I/view?usp=drive_link', repositoryUrl: '' };
 /*ENDCONFIG*/</script>
 
 <a class="skip" href="#main">К содержимому</a>
@@ -283,6 +283,7 @@ window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.go
     </a>
     <nav class="nav" id="nav" aria-label="Главная навигация">
       <a href="#world">Игра</a>
+      <a href="#teaser">Тизер</a>
       <a href="#market">Рынок</a>
       <a href="#features">Механики</a>
       <a href="#gallery">Скриншоты</a>
@@ -306,7 +307,7 @@ window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.go
         <h1>Маленькая долина. <em>Большие решения.</em></h1>
         <p class="lead">NODEWORK — уютная экономическая стратегия. Строй мастерские, соединяй их в производственные цепочки и держи равновесие на живом рынке.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Первая альфа</a>
+          <a class="btn btn-gold" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Скачать альфу</a>
           <a class="btn btn-ghost" href="#market">Попробовать рынок</a>
         </div>
       </div>
@@ -321,6 +322,22 @@ window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.go
       </div>
     </div>
   </div>
+
+  <section id="teaser" aria-labelledby="teaser-t">
+    <div class="wrap">
+      <div class="gal-head">
+        <div class="kicker">Alpha 0.18.0</div>
+        <h2 id="teaser-t">Сезоны <em>и погода</em></h2>
+        <p>Исследуй долину, строй производство и планируй работу на три дня вперёд. Осадки меняют влажность почвы, а снег замедляет поставки.</p>
+      </div>
+      <video controls playsinline preload="none" width="1280" height="720"
+        poster="assets/nodework-018-poster.jpg" aria-label="Геймплейный тизер NODEWORK Alpha 0.18.0"
+        style="display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#132821">
+        <source src="assets/nodework-018-teaser.mp4" type="video/mp4">
+        <a href="assets/nodework-018-teaser.mp4">Открыть тизер MP4</a>
+      </video>
+    </div>
+  </section>
 
   <section id="world" aria-labelledby="world-t">
     <div class="wrap world-grid">
@@ -422,12 +439,13 @@ window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.go
     <div class="wrap">
       <div class="release">
         <div class="rel-copy">
-          <div class="kicker">Первая публичная альфа</div>
+          <div class="kicker">Обновление Alpha 0.18.0</div>
           <h2 id="dl-t">Долина ждёт <em>хозяина</em></h2>
-          <p>Первая публичная альфа NODEWORK уже доступна для Windows. Строй производственные цепочки, управляй экономикой долины и делись впечатлениями — твои отзывы помогут сделать игру лучше.</p>
-          <div class="meta"><span>Windows · x64</span><span id="ver">0.14.0 Alpha</span><span>W4steR Games</span></div>
-          <a id="dl" class="btn btn-gold" href="https://drive.google.com/file/d/1oQOzQ9hlFri5xpSJgGjYzDDgO-FwLlBl/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span id="dl-t2">Скачать для Windows</span></a>
-          <p class="rel-status" id="dl-status">Alpha 0.14 · Windows x64 · ZIP на Google Диске. Сохранения могут быть несовместимы с будущими версиями.</p>
+          <p>Скачай NODEWORK для Windows. В Alpha 0.18.0 появились четыре сезона, прогноз на три дня и погода, которая влияет на урожай и доставки.</p>
+          <div class="meta"><span>Windows · x64</span><span id="ver">0.18.0 Alpha</span><span>W4steR Games</span></div>
+          <a id="dl" class="btn btn-gold" href="https://drive.google.com/file/d/1RMadd6te8qVyIAEU9q8uXp32BBoJI_-I/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span id="dl-t2">Скачать Alpha 0.18.0 для Windows</span></a>
+
+          <p class="rel-status" id="dl-status">Alpha 0.18.0 · Windows x64 · ZIP на Google Диске. Сохранения могут быть несовместимы с будущими версиями.</p>
         </div>
         <div class="rel-icon"><img src="assets/icon.webp" width="640" height="640" loading="lazy" alt="Иконка NODEWORK: три островка с домом, лесопилкой и мастерской, соединённые светящейся нодой"></div>
       </div>
@@ -470,7 +488,7 @@ window.NODEWORK_SITE = { version: '0.14.0 Alpha', downloadUrl: 'https://drive.go
   if(CFG.repositoryUrl) $('repo').href=CFG.repositoryUrl;
   if(CFG.downloadUrl && /^https:\/\//.test(CFG.downloadUrl)){
     var d=$('dl'); d.href=CFG.downloadUrl; d.removeAttribute('aria-disabled'); d.removeAttribute('tabindex'); d.removeAttribute('role');
-    $('dl-t2').textContent='Скачать для Windows';
+    $('dl-t2').textContent='Скачать Alpha 0.18.0 для Windows';
   }
 
   /* mobile nav */
